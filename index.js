@@ -56,8 +56,6 @@ const myserver = http.createServer(app);
 // });
 
 
-
-
 const PORT = 7000;
 myserver.listen(PORT, () => {
     console.log(`Server is running on localhost: ${PORT}`);
